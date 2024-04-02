@@ -3,7 +3,6 @@
 Welcome to our wiki!
 > Ajouter une description sur ce que fait notre application
 
-
 ## What we use 
 
 * Programming Languages
@@ -16,14 +15,11 @@ Welcome to our wiki!
 * [Kubernetes](https://kubernetes.io/fr/) 
 * [OpenWhisk](https://openwhisk.apache.org/)
 
+
 ### API used
 
 Mettre ici la liste des API qu'on a utilisé
 
- 
-
-
-## DOC TO READ 
 
 
 
