@@ -3,6 +3,18 @@
 Welcome to our wiki!
 > Ajouter une description sur ce que fait notre application
 
+## TO-DO
+
+- [x] Action Conversion adr GPS (Quentin)
+- [x] Action info traffic (Quentin)
+- [x] Action Météo (Quentin)
+- [ ] Action Dashboard (Axelle)
+- [ ] Action Jour férié / week-end notification (Rayan)
+- [ ] Action Réveil (si c’est jour de semaine réveil 7h, si c’est week end ou férié réveil 10h) (Raph ?)
+- [ ] Action Mémo (notes) (Sabrine) 
+
+
+
 ## What we use 
 
 * Programming Languages
