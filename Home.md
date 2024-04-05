@@ -5,13 +5,15 @@ Welcome to our wiki!
 
 ## TO-DO
 
+- [x] Action Get Inputs
 - [x] Action Conversion adr GPS (Quentin)
 - [x] Action info traffic (Quentin)
 - [x] Action Météo (Quentin)
-- [ ] Action Dashboard (Axelle)
-- [ ] Action Jour férié / week-end notification (Rayan)
+- [x] Action Jour férié / week-end notification (Rayan)
 - [ ] Action Réveil (si c’est jour de semaine réveil 7h, si c’est week end ou férié réveil 10h) (Raph ?)
 - [ ] Action Mémo (notes) (Sabrine) 
+- [ ] Action Dashboard (Axelle)
+- [ ] Créer les actions et séquence
 
 
 
