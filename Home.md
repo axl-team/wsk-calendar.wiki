@@ -22,7 +22,7 @@ Welcome to our wiki!
   * Python 
   * JavaScript
   * Go 
-  * Java
+  * PHP
 
 * [Git Flow](https://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html)
 * [Kubernetes](https://kubernetes.io/fr/) 
