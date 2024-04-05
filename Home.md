@@ -11,7 +11,7 @@ Welcome to our wiki!
 - [x] Action Météo (Quentin)
 - [x] Action Jour férié / week-end notification (Rayan)
 - [ ] Action Mémo (notes) (Sabrine) 
-- [ ] Action Dashboard (Axelle)
+- [ ] Dashboard (Axelle)
 - [ ] Créer les actions et séquence
 
 
